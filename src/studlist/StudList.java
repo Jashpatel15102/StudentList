@@ -14,7 +14,7 @@ public class StudList {
 
    
     public static void main(String[] args) {
-        Student[] slist=new Student[5];
+        Student[] slist=new Student[3];
         
         slist[0]=new Student("Micheal","9923458765");
         slist[1]=new Student("Megha","10");
