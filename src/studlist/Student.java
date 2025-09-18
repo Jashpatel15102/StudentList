@@ -13,13 +13,13 @@ package studlist;
 public class Student {
     private String sName;
     private String sId;
-    private String email;
+    private String semail;
 
     
-    public Student(String sName, String sId) {
+    public Student(String sName, String sId, String semail) {
         this.sName = sName;
         this.sId = sId;
-        this.email = email;
+        this.semail = semail;
         
     }
     
@@ -53,8 +53,8 @@ public class Student {
         this.sId = sId;
     }
     
-    public void getemail(email){
-        this.email = email;
+    public void getsemail(String semail){
+        this.semail = semail;
     }
 
     @Override
