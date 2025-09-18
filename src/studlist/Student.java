@@ -13,6 +13,7 @@ package studlist;
 public class Student {
     private String sName;
     private String sId;
+    private String email;
 
     
     public Student(String sName, String sId) {
