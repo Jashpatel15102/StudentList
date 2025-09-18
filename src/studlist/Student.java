@@ -19,6 +19,8 @@ public class Student {
     public Student(String sName, String sId) {
         this.sName = sName;
         this.sId = sId;
+        this.email = email;
+        
     }
     
 
@@ -49,6 +51,10 @@ public class Student {
      */
     public void setsId(String sId) {
         this.sId = sId;
+    }
+    
+    public void getemail(email){
+        this.email = email;
     }
 
     @Override
